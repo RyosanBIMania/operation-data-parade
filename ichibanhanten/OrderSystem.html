@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order System - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+    <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html" class="active">一番飯店</a></li>
+          <li><a href="../ovice.html">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="article-main">
+    <div class="article-content">
+      <div class="article-header">
+        <h1 class="article-title">Order System</h1>
+            <div class="prop-item"><span class="prop-label">Tools</span><span class="prop-value">Bubble</span></div>
+            <div class="prop-item"><span class="prop-label">Status</span><span class="prop-value">運用中</span></div>
+      </div>
+      <div class="article-body">
+          <p class="article-paragraph">ノーコードツールBubbleを使用して、オーダーシステムを構築。</p>
+          <div class="article-bookmark"><a href="https://bubble.io/" target="_blank" rel="noopener">The best way to build web apps without code | Bubble</a></div>
+          <p class="article-paragraph">一番飯店独自の仕様を反映させるため、要件定義から実施をし、2021年11月におおよその開発が完了しています。</p>
+          <p class="article-paragraph">アプリ開発はオンラインサロンNoCodeWalkerで実装していただきました。</p>
+          <div class="article-bookmark"><a href="https://nocodewalker.com/onlinesalon/" target="_blank" rel="noopener">NoCodeWalker オンラインサロン｜NoCodeWalker</a></div>
+          <p class="article-paragraph">以下に、簡単な機能の紹介をいたします。</p>
+          <h2 class="article-subtitle">オーダー登録</h2>
+          <figure class="article-figure"><img src="../images/f2c3f6b67c4b1bb264399008d27af28b.png" alt="Order System" loading="lazy"></figure>
+          <p class="article-paragraph">ホールではテーブルを指定した後に、商品、数量の情報を入力し、[注文する]をタップするとオーダーが登録されます。</p>
+          <h2 class="article-subtitle">オーダーリスト</h2>
+          <figure class="article-figure"><img src="../images/d93ca2d2bc46b96fb407500d7b4dd182.jpeg" alt="Order System" loading="lazy"></figure>
+          <p class="article-paragraph">厨房ではリストがリアルタイムで更新されていきます。</p>
+          <p class="article-paragraph">ホールから商品に優先度をつける（お酒とおつまみは先に出すなど）とリストの順番が上にあがります。</p>
+          <p class="article-paragraph">厨房では料理ができると、提供済みボタンをタップし、リストから商品を消していきます。</p>
+          <p class="article-paragraph">また右側にある[ドリンク・デザート]をタップすると、商品が絞り込まれ、厨房以外でのお酒の提供のときに活用できます。</p>
+          <h2 class="article-subtitle">会計</h2>
+          <figure class="article-figure"><img src="../images/c9a1bfff5443312de4ec42c23a20e443.png" alt="Order System" loading="lazy"></figure>
+          <p class="article-paragraph">会計はテーブル単位でおこない、一括会計と個別会計を選択することが可能です。</p>
+          <h2 class="article-subtitle">商品管理</h2>
+          <figure class="article-figure"><img src="../images/435acdf5d944fea3ece60e8babd3306e.png" alt="Order System" loading="lazy"></figure>
+          <p class="article-paragraph">商品マスター登録画面です。</p>
+          <p class="article-paragraph">店内金額の他にテイクアウト金額も登録できます。期間限定メニューなどを登録しておき、時期が来たらメニューリストに載せることも可能です。</p>
+          <h2 class="article-subtitle">データ</h2>
+          <figure class="article-figure"><img src="../images/d8b62482820b5f2f3ecf5f996fb8a1e1.png" alt="Order System" loading="lazy"></figure>
+          <p class="article-paragraph">注文データはこのように登録されます。</p>
+          <p class="article-paragraph">これらはAPIでデータ連携が可能なので、データベースに貯め、売上データの分析を行います。</p>
+          <h2 class="article-subtitle">店長コメント</h2>
+          <figure class="article-figure"><img src="../images/1accdfab2208dd42eee8f80a515423fa.jpg" alt="Order System" loading="lazy"></figure>
+          <div class="article-callout"><p>今まではお客様を席をご案内しないとオーダーがとれなかったのですが、このオーダーシステムは満席の状態でも待っているお客様のオーダーを伺い、厨房に伝達をすることが可能です。
+そのため、お客様が着席されたタイミングで料理をお届けすることができるようになりました。
+システムの導入は、私たち店員の作業が楽になるだけでなく、お客様の満足度をさらに上げる働きもあります。</p></div>
+          <h2 class="article-subtitle">事例</h2>
+          <p class="article-paragraph">オーダーシステムを構築してくれたWalkersさんに事例取材をしていただきました。</p>
+          <div class="article-bookmark"><a href="https://walker-s.co.jp/media/interview-ichibanhanten/" target="_blank" rel="noopener">柔軟なカスタマイズで最適なオーダーシステムを実現。スタッフの負担を50%削減できるシステムを構築できた理由 | Walkersメディア</a></div>
+          <h2 class="article-subtitle">宣伝</h2>
+          <p class="article-paragraph">本オーダーシステムをつくってくださったNoCodeWalkerチームによるノーコードスクールです。</p>
+          <p class="article-paragraph">このようなシステムをサクサクつくりたい人はぜひご覧ください！</p>
+          <div class="article-bookmark"><a href="https://zeroichi.education/" target="_blank" rel="noopener">ゼロイチ</a></div>
+          <div class="article-tweets">
+            <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1450321117135077376"></a></blockquote></div>
+          </div>
+
+      </div>
+      <div class="article-back">
+        <a href="../ichibanhanten.html" class="btn-back">&larr; 一番飯店 情シスの部室へ戻る</a>
+      </div>
+    </div>
+  </main>
+
+    <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>

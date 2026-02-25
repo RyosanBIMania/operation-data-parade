@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>リモート飲み会はoViceでやろう - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+    <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html">一番飯店</a></li>
+          <li><a href="../ovice.html" class="active">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="article-main">
+    <div class="article-content">
+      <div class="article-header">
+        <div class="article-date">2020/12/10</div>
+        <h1 class="article-title">リモート飲み会はoViceでやろう</h1>
+      </div>
+      <div class="article-body">
+          <p class="article-paragraph">なかなかコミュニケーションのとりづらいリモート飲み会、oViceなら解消できます。</p>
+          <p class="article-paragraph">👇記事の書いてあるnoteのリンクはこちら👇</p>
+          <div class="article-bookmark"><a href="https://note.com/ryosanbimania/n/n66ff9462f091" target="_blank" rel="noopener">リモート飲み会はoViceでやろう｜りょうさん｜note</a></div>
+          <div class="article-gallery">
+            <figure class="article-figure"><img src="../images/d7bb4bed3556096c75b2d54a3011d7e1.png" alt="リモート飲み会はoViceでやろう" loading="lazy"></figure>
+          </div>
+
+      </div>
+      <div class="article-back">
+        <a href="../ovice.html" class="btn-back">&larr; ovice 紹介記事一覧へ戻る</a>
+      </div>
+    </div>
+  </main>
+
+    <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+  
+</body>
+</html>

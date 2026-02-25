@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自由に使えるoViceのレイアウトを無料公開します - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+    <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html">一番飯店</a></li>
+          <li><a href="../ovice.html" class="active">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="article-main">
+    <div class="article-content">
+      <div class="article-header">
+        <div class="article-date">2021/02/17</div>
+        <h1 class="article-title">自由に使えるoViceのレイアウトを無料公開します</h1>
+      </div>
+      <div class="article-body">
+          <p class="article-paragraph">oViceの背景はイメージ画像です。</p>
+          <p class="article-paragraph">そのイメージ画像を自作していますので、無償で公開させていただいています。</p>
+          <p class="article-paragraph">※現在はStandard Edition向けの大きさのみです</p>
+          <p class="article-paragraph">👇記事の書いてあるnoteのリンクはこちら👇</p>
+          <div class="article-bookmark"><a href="https://note.com/ryosanbimania/n/nacc051489a5e" target="_blank" rel="noopener">自由に使えるoViceのレイアウトを無料公開します｜りょうさん｜note</a></div>
+          <div class="article-gallery">
+            <figure class="article-figure"><img src="../images/646046ada778a13f51b5716a347d7d3c.png" alt="自由に使えるoViceのレイアウトを無料公開します" loading="lazy"></figure>
+          </div>
+
+      </div>
+      <div class="article-back">
+        <a href="../ovice.html" class="btn-back">&larr; ovice 紹介記事一覧へ戻る</a>
+      </div>
+    </div>
+  </main>
+
+    <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+  
+</body>
+</html>

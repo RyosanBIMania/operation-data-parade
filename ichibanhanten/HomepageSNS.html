@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ホームページとSNS - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+    <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html" class="active">一番飯店</a></li>
+          <li><a href="../ovice.html">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="article-main">
+    <div class="article-content">
+      <div class="article-header">
+        <h1 class="article-title">ホームページとSNS</h1>
+            <div class="prop-item"><span class="prop-label">Tools</span><span class="prop-value">Wordpress, Google Analytics, Twitter, Instagram</span></div>
+            <div class="prop-item"><span class="prop-label">Status</span><span class="prop-value">運用中</span></div>
+      </div>
+      <div class="article-body">
+          <h2 class="article-subtitle">ホームページの導入</h2>
+          <figure class="article-figure"><img src="../images/0005cda4ab9de5f99c5987d016c61a57" alt="ホームページとSNS" loading="lazy"></figure>
+          <p class="article-paragraph">従来はホームページやGoogleストアなどがなかったため、営業時間などの情報は電話でのお問合せか店頭に張り紙をするのみでした。</p>
+          <p class="article-paragraph">ホームページを作成したことにより、高田馬場でお店を探すときに「高田馬場 町中華」と検索をされて、一番飯店にいらっしゃるお客様が増えました。当店をご存知ない方でもお店の情報が把握できる点がホームページの魅力です。</p>
+          <div class="article-bookmark"><a href="http://ichibanhanten.com/" target="_blank" rel="noopener">一番飯店オフィシャル</a></div>
+          <p class="article-paragraph">また当店のホームページは英語・中国語・韓国語のメニュー表示が可能です。</p>
+          <div class="article-bookmark"><a href="https://data-parade.com/portfolio/ichibanhanten_lang" target="_blank" rel="noopener">一番飯店 多言語メニュー</a></div>
+          <p class="article-paragraph">スマートフォンでQRコードを読み込んでいただけますと、各言語のメニューが表示されます。</p>
+          <h2 class="article-subtitle">SNSの導入</h2>
+          <p class="article-paragraph">営業時間や日々の情報はSNSにより発信をおこなっています。</p>
+          <p class="article-paragraph">常連の方々にご覧いただいたり、#一番飯店 などハッシュタグ付きで投稿いただいたものに返答するなど、新たなコミュニケーションが実現できています。</p>
+          <p class="article-paragraph">オフィシャルアカウント（店長）</p>
+          <div class="article-bookmark"><a href="https://twitter.com/ichibanhanten" target="_blank" rel="noopener">@ichibanhanten</a></div>
+          <p class="article-paragraph">情シスアカウント</p>
+          <div class="article-bookmark"><a href="https://twitter.com/ichibanhantencm" target="_blank" rel="noopener">@ichibanhantencm</a></div>
+          <div class="article-bookmark"><a href="https://www.instagram.com/ichibanhanten.official/" target="_blank" rel="noopener">Instagram</a></div>
+
+      </div>
+      <div class="article-back">
+        <a href="../ichibanhanten.html" class="btn-back">&larr; 一番飯店 情シスの部室へ戻る</a>
+      </div>
+    </div>
+  </main>
+
+    <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+  
+</body>
+</html>

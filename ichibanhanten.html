@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一番飯店 情シスの部室 - Data Parade</title>
+  <meta name="description" content="高田馬場の町中華・一番飯店の情報システム部。データ分析基盤の構築と運用を行っています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/subpage.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="ichibanhanten.html" class="active">一番飯店</a></li>
+          <li><a href="ovice.html">ovice</a></li>
+          <li><a href="index.html#news">News</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Hero Cover ===== -->
+  <section class="subpage-hero">
+    <img src="images/ichiban_cover.jpg" alt="一番飯店の外観" class="subpage-hero-img">
+  </section>
+
+  <!-- ===== Page Title ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="subpage-title-block">
+        <img src="images/ichiban_icon.png" alt="一番飯店アイコン" class="subpage-icon">
+        <h1 class="subpage-title">一番飯店 情シスの部室</h1>
+      </div>
+
+      <!-- Architecture Diagram -->
+      <div class="architecture-diagram">
+        <img src="images/ichiban_architecture.png" alt="一番飯店 システム構成図">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Mission ===== -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Mission</h2>
+      <div class="mission-text">
+        <p>オーダーシステムやIoTデバイス、その他の様々なデータを集め、データベースに貯め、データの可視化を行うことでデータに基づいた適切な経営判断を実現します。</p>
+        <p>この一連の流れを全て仕組み化することが、一番飯店情報システム部のミッションとなります。</p>
+        <p>不足している技術力について、学習を進めながら、実現へのステップを固めていきます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Hot Topix ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Hot Topix</h2>
+      <div class="hot-topix-grid">
+        <div class="hot-topix-card">
+          <p>NoCodeツールBubbleをつかってオーダーシステムを作成中。</p>
+          <a href="ichibanhanten/OrderSystem.html" class="btn-primary">Order System</a>
+        </div>
+        <div class="hot-topix-card">
+          <p>オーダーシステムの売上データや各種SNSのデータ抽出のためにPythonを習得中。</p>
+          <a href="ichibanhanten/Python.html" class="btn-primary">Python</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Detail ===== -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Detail</h2>
+      <div class="detail-grid">
+
+        <a href="ichibanhanten/HomepageSNS.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-image">
+            <img src="images/ichiban_homepage_sns.png" alt="ホームページとSNS" loading="lazy">
+          </div>
+          <div class="detail-card-body">
+            <h3>ホームページとSNS</h3>
+            <span class="detail-number">1</span>
+            <span class="status-tag status-active">運用中</span>
+            <div class="detail-tags">
+              <span>Wordpress</span><span>Google Analytics</span><span>Twitter</span><span>Instagram</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="ichibanhanten/OrderSystem.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-image">
+            <img src="images/ichiban_ordersystem.png" alt="Order System" loading="lazy">
+          </div>
+          <div class="detail-card-body">
+            <h3>Order System</h3>
+            <span class="detail-number">2</span>
+            <span class="status-tag status-active">運用中</span>
+            <div class="detail-tags">
+              <span>Bubble</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="ichibanhanten/IoT.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-body no-image">
+            <div class="detail-card-text">
+              <p class="detail-description">IoT</p>
+              <p class="detail-note">（IoTではないけど）1Fと2Fの状況がわかるネットワークカメラを配置</p>
+              <p class="detail-note">冷蔵庫の温度管理と着座センサーをやりたいと思う今日この頃</p>
+            </div>
+            <h3>IoT</h3>
+            <span class="detail-number">3</span>
+            <span class="status-tag status-pending">未着手</span>
+          </div>
+        </a>
+
+        <a href="ichibanhanten/Python.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-image">
+            <img src="images/ichiban_python.png" alt="Python" loading="lazy">
+          </div>
+          <div class="detail-card-body">
+            <h3>Python</h3>
+            <span class="detail-number">4</span>
+            <span class="status-tag status-wip">着手中</span>
+            <div class="detail-tags">
+              <span>Python</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="ichibanhanten/ETL.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-image">
+            <img src="images/ichiban_etl.png" alt="ETL" loading="lazy">
+          </div>
+          <div class="detail-card-body">
+            <h3>ETL</h3>
+            <span class="detail-number">5</span>
+            <span class="status-tag status-active">運用中</span>
+            <div class="detail-tags">
+              <span>DataSpider</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="ichibanhanten/DWH.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-image">
+            <img src="images/ichiban_dwh.png" alt="DWH" loading="lazy">
+          </div>
+          <div class="detail-card-body">
+            <h3>DWH</h3>
+            <span class="detail-number">6</span>
+            <span class="status-tag status-active">運用中</span>
+            <div class="detail-tags">
+              <span>Dr.Sum</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="ichibanhanten/VisualizeAnalysis.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-image">
+            <img src="images/ichiban_visualize.png" alt="Visualize & Analyze" loading="lazy">
+          </div>
+          <div class="detail-card-body">
+            <h3>Visualize & Analyze</h3>
+            <span class="detail-number">7</span>
+            <span class="status-tag status-active">運用中</span>
+            <div class="detail-tags">
+              <span>MotionBoard</span><span>LINE</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="ichibanhanten/VirtualAssistant.html" class="detail-card" style="text-decoration:none;color:inherit;">
+          <div class="detail-card-image">
+            <img src="images/ichiban_assistant.png" alt="Virtual Assistant" loading="lazy">
+          </div>
+          <div class="detail-card-body">
+            <h3>Virtual Assistant</h3>
+            <span class="detail-number">8</span>
+            <span class="status-tag status-active">運用中</span>
+            <div class="detail-tags">
+              <span>dejiren</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+
+</body>
+</html>

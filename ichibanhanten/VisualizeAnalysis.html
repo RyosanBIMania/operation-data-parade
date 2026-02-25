@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualize & Analyze - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+    <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html" class="active">一番飯店</a></li>
+          <li><a href="../ovice.html">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main class="article-main">
+    <div class="article-content">
+      <div class="article-header">
+        <h1 class="article-title">Visualize & Analyze</h1>
+            <div class="prop-item"><span class="prop-label">Tools</span><span class="prop-value">MotionBoard, LINE</span></div>
+            <div class="prop-item"><span class="prop-label">Status</span><span class="prop-value">運用中</span></div>
+      </div>
+      <div class="article-body">
+          <p class="article-paragraph">BIダッシュボード「MotionBoard」で検証</p>
+          <div class="article-bookmark"><a href="https://www.wingarc.com/product/motionboard/index.html" target="_blank" rel="noopener">データを集約・可視化 BIダッシュボード MotionBoard｜ウイングアーク１ｓｔ</a></div>
+          <p class="article-paragraph">MotionBoardはデータ可視化の要素が強いBI製品となるが、機能性やデザイン性の観点からもITリテラシーの高くない方にもデータ分析ができる点が魅力。</p>
+          <h2 class="article-subtitle">OrderSystem Analysis</h2>
+          <figure class="article-figure"><img src="../images/bd82f18bcd61c9b74b0d6adb3374dd06.png" alt="Visualize & Analyze" loading="lazy"></figure>
+          <p class="article-paragraph">ノーコードツールで作成したオーダーシステムのデータを可視化している。</p>
+          <div class="article-bookmark"><a href="ichibanhanten/OrderSystem.html" target="_blank" rel="noopener">一番飯店 オーダーシステム</a></div>
+          <p class="article-paragraph">売上データの分析だけでなく、料理の提供時間を算出して可視化。</p>
+          <p class="article-paragraph">このダッシュボードにより売上と提供時間を考慮した意思決定を実現することが可能となった。</p>
+          <h2 class="article-subtitle">HomePage Analysis</h2>
+          <figure class="article-figure"><img src="../images/d827b35176f3a75a06fa3da6ae7ad3d2.png" alt="Visualize & Analyze" loading="lazy"></figure>
+          <p class="article-paragraph">ホームページのPageView数の可視化。メディア露出時のPV数の影響や売上への影響が確認することができる。</p>
+
+      </div>
+      <div class="article-back">
+        <a href="../ichibanhanten.html" class="btn-back">&larr; 一番飯店 情シスの部室へ戻る</a>
+      </div>
+    </div>
+  </main>
+
+    <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+  
+</body>
+</html>

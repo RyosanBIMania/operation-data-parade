@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>oViceレイアウトデザイン - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html">一番飯店</a></li>
+          <li><a href="../ovice.html">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio" class="active">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Article Content ===== -->
+  <main class="article-main">
+    <div class="container">
+      <article class="article-content">
+        <div class="article-header">
+          <time class="article-date" datetime="2021-3-20">2021/3/20</time>
+          <h1 class="article-title">oViceレイアウトデザイン</h1>
+        </div>
+
+        <div class="article-body">
+        <p class="article-paragraph">バーチャルオフィス【oVice】のデザイン</p>
+        <div class="article-gallery">
+          <figure class="article-figure">
+            <img src="../images/75dbd41ca1130f54b62e381e5b33169e.png" alt="oViceレイアウトデザイン" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/6a1095bf3a68211e013ed943dd9bea3b.png" alt="oViceレイアウトデザイン" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/e6981cf632d32e05465c0b4c2733cbe6.png" alt="oViceレイアウトデザイン" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/1e60036909198a3cc265e1827a71c432.png" alt="oViceレイアウトデザイン" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/9d023c9458b6ddfe6ea38d223c2ea9f4.png" alt="oViceレイアウトデザイン" loading="lazy">
+          </figure>
+        </div>
+        </div>
+
+        <div class="article-back">
+          <a href="../index.html#portfolio" class="btn-back">← Portfolio 一覧へ戻る</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+
+</body>
+</html>

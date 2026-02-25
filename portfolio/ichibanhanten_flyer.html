@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一番飯店 フライヤー - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html">一番飯店</a></li>
+          <li><a href="../ovice.html">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio" class="active">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Article Content ===== -->
+  <main class="article-main">
+    <div class="container">
+      <article class="article-content">
+        <div class="article-header">
+          <time class="article-date" datetime="2021-3-18">2021/3/18</time>
+          <h1 class="article-title">一番飯店 フライヤー</h1>
+        </div>
+
+        <div class="article-body">
+        <p class="article-paragraph">一番飯店メニューのチラシを複数パターン作成しています</p>
+        <p class="article-paragraph">宣伝用フライヤー</p>
+        <p class="article-paragraph">お店の前に置くA3型チラシ</p>
+        <p class="article-paragraph">店内用期間限定メニュー</p>
+        <p class="article-paragraph">デザイナー</p>
+        <div class="article-gallery">
+          <figure class="article-figure">
+            <img src="../images/9312eba6b57dc3c13f4c04b2c2b3dad2.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/a9c82b622f7d8826ce4e70a4a3401fd0.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/a3d015ef74d8dd509212ae3b725072a3.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/56a7fcb482930e8a1857aa3f36b6a19e.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/979c5871f40f6927552402cb411f92b2.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/342d9627f88ea0d3ee08ec512339397a.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/5e5abf6d59d86f7312f7bcd20434166c.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/f37f39622f6d25bdf1ef5277584f479e.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/07340c76c911920a5026c0807424bcae.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/f852339517680f5f28bc1506eb18ac77.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/5b5c0e4d44d3e892137c5b62ff322808.png" alt="一番飯店 フライヤー" loading="lazy">
+          </figure>
+        </div>
+        </div>
+
+        <div class="article-back">
+          <a href="../index.html#portfolio" class="btn-back">← Portfolio 一覧へ戻る</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Python scripts (used for image download during development)
+*.py
+__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~

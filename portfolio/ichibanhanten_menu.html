@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>一番飯店 グランドメニュー - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html">一番飯店</a></li>
+          <li><a href="../ovice.html">ovice</a></li>
+          <li><a href="../index.html#news">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio" class="active">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Article Content ===== -->
+  <main class="article-main">
+    <div class="container">
+      <article class="article-content">
+        <div class="article-header">
+          <time class="article-date" datetime="2022-3-6">2022/3/6</time>
+          <h1 class="article-title">一番飯店 グランドメニュー</h1>
+        </div>
+
+        <div class="article-body">
+        <p class="article-paragraph">グランドメニューの改訂作業を行いました。デザインからデータ管理、印刷まで一貫して対応しています。</p>
+        <p class="article-paragraph">メニュー構成</p>
+        <p class="article-paragraph">デザイナー</p>
+        <div class="article-gallery">
+          <figure class="article-figure">
+            <img src="../images/01046a424090b3d98549b21332372255.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/dfd6516051b61a3e81cba107df989739.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/8468f153b2e6ccf31862e45eb0816c26.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/5862565ef0ec6fcde1a493302df4af81.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/98e4f33c5e66ff8138677195b9a39fdb.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/759431657c3b1c4f18a5a36bddf0211a.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/868b403b0a1a6e57e54bad18b3c52233.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/21d3f01b331bb539fc27b25a3fb0ee52.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/e20ff0abb6e5db16d2ccd89bbb837ec9.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/23cfd07e15213d2654014eb9836a98a5.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/f76d16c334b5f44f4eb626845ee78168.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/a0ddda95ff0e7484270a317403ad99a4.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/d478130048cbd8c75a686d2aabcfb575.png" alt="一番飯店 グランドメニュー" loading="lazy">
+          </figure>
+        </div>
+        <div class="article-tweets">
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1499365074976534534"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1500033683562299392"></a></blockquote></div>
+        </div>
+        </div>
+
+        <div class="article-back">
+          <a href="../index.html#portfolio" class="btn-back">← Portfolio 一覧へ戻る</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+</body>
+</html>

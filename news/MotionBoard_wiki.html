@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>「MotionBoard wikiって何？」に登壇します - Data Parade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/subpage.css">
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="site-logo">Data Parade</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../ichibanhanten.html">一番飯店</a></li>
+          <li><a href="../ovice.html">ovice</a></li>
+          <li><a href="../index.html#news" class="active">News</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../index.html#portfolio">Portfolio</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="メニュー">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Article Content ===== -->
+  <main class="article-main">
+    <div class="container">
+      <article class="article-content">
+        <div class="article-header">
+          <time class="article-date" datetime="2021-2-28">2021/2/28</time>
+          <h1 class="article-title">「MotionBoard wikiって何？」に登壇します</h1>
+        </div>
+
+        <div class="article-body">
+        <p class="article-paragraph">nestメンバーと作らせていただいた、MotionBoard wikiがいよいよお披露目となります。</p>
+        <p class="article-paragraph">MotionBoardの機能紹介を公式・非公式問わず集めているこのサイト。作り方に悩むMotionBoarderにはぜひご覧になっていただきたいです。</p>
+        <div class="article-gallery">
+          <figure class="article-figure">
+            <img src="../images/49b8fc21e7e9328b6b6a3877af1605e1.png" alt="「MotionBoard wikiって何？」に登壇します" loading="lazy">
+          </figure>
+          <figure class="article-figure">
+            <img src="../images/c752a0f5edc0dcd46b8257aaf54b8bf4.png" alt="「MotionBoard wikiって何？」に登壇します" loading="lazy">
+          </figure>
+        </div>
+        <div class="article-tweets">
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1366159060488228867"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1364507914757545988"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374858857059508224"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374629574563176449"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374627928030412807"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374623494047203329"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374622345441120258"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374631370304016385"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374630219651313669"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374629160707006465"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374626823057801216"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374623857017982979"></a></blockquote></div>
+      <div class="tweet-embed"><blockquote class="twitter-tweet"><a href="https://twitter.com/i/status/1374625152554598401"></a></blockquote></div>
+        </div>
+        </div>
+
+        <div class="article-back">
+          <a href="../index.html#news" class="btn-back">← News 一覧へ戻る</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Data Parade Co.Ltd. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => navLinks.classList.toggle('active'));
+    navLinks.querySelectorAll('a').forEach(link =>
+      link.addEventListener('click', () => navLinks.classList.remove('active'))
+    );
+  </script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+</body>
+</html>
